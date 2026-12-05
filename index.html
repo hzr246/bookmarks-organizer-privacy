@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>书签整理助手 · 隐私政策</title>
+<style>
+  :root { --ink:#1b2230; --sub:#5b667a; --line:#e4e9f2; --brand:#0c4eac; }
+  * { box-sizing: border-box; }
+  body { margin:0; background:#f5f7fb; color:var(--ink);
+    font-family: "PingFang SC","Microsoft YaHei","Noto Sans SC",system-ui,-apple-system,sans-serif;
+    line-height:1.85; font-size:16px; }
+  header { position:sticky; top:0; z-index:9; background:#fff; border-bottom:1px solid var(--line); }
+  .bar { max-width:820px; margin:0 auto; padding:16px 24px; display:flex; align-items:center; gap:12px; }
+  .logo { width:34px; height:34px; border-radius:9px; background:linear-gradient(150deg,#1663c7,#0a3f8d);
+    display:flex; align-items:center; justify-content:center; }
+  .logo svg { width:18px; height:18px; }
+  .bar h1 { font-size:17px; margin:0; font-weight:600; letter-spacing:.3px; }
+  .bar span { margin-left:auto; font-size:13px; color:var(--sub); }
+  main { max-width:820px; margin:0 auto; padding:36px 24px 72px; }
+  .card { background:#fff; border:1px solid var(--line); border-radius:16px; padding:34px 38px; }
+  h2 { font-size:19px; margin:34px 0 10px; padding-left:11px; border-left:3px solid var(--brand); line-height:1.3; }
+  h2:first-of-type { margin-top:6px; }
+  p, li { color:#2c3547; }
+  ul { padding-left:22px; margin:8px 0; }
+  li { margin:6px 0; }
+  .meta { color:var(--sub); font-size:14px; margin:0 0 26px; }
+  .lead { background:#f0f5ff; border:1px solid #d6e3fb; border-radius:12px; padding:16px 18px; margin:0 0 8px; }
+  .lead strong { color:var(--brand); }
+  table { width:100%; border-collapse:collapse; margin:10px 0 4px; font-size:15px; }
+  th, td { text-align:left; padding:10px 12px; border-bottom:1px solid var(--line); vertical-align:top; }
+  th { background:#f7f9fd; font-weight:600; color:var(--sub); }
+  footer { max-width:820px; margin:0 auto; padding:0 24px 48px; color:var(--sub); font-size:13px; }
+  @media (max-width:600px) { .card { padding:24px 20px; } body { font-size:15px; } }
+</style>
+</head>
+<body>
+<header>
+  <div class="bar">
+    <div class="logo"><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round"><path d="M6 3h12v18l-6-4.5L6 21z"/></svg></div>
+    <h1>书签整理助手 · 隐私政策</h1>
+    <span>v1.0 · 2026-12-06</span>
+  </div>
+</header>
+
+<main>
+<article class="card">
+  <p class="meta">适用产品：浏览器扩展「书签整理助手」（Microsoft Edge / Google Chrome）</p>
+
+  <div class="lead">
+    <p><strong>一句话说明：</strong>本扩展不收集、不上传、不共享任何个人信息。你的书签与访问频次数据只保存在你自己的浏览器里，开发者看不到，也无从获取。</p>
+  </div>
+
+  <h2>1. 我们收集哪些信息</h2>
+  <p><strong>我们不收集任何信息。</strong>本扩展没有服务器，没有账号体系，不含统计、埋点、广告或第三方追踪代码。你在扩展面板中的所有操作都在本地浏览器内完成。</p>
+
+  <h2>2. 扩展申请的权限及用途</h2>
+  <table>
+    <tr><th>权限</th><th>用途</th></tr>
+    <tr><td>bookmarks（书签）</td><td>读取、整理、移动、重命名、删除你的书签与文件夹。这是扩展的核心功能，只在扩展面板中由你主动操作时发生。</td></tr>
+    <tr><td>history（历史记录）</td><td>以<strong>只读</strong>方式统计每个网址被访问的次数，用于「按使用频次排序」和「刷新频次」。不读取、不保存任何搜索词、访问时间线或页面内容。</td></tr>
+    <tr><td>storage（存储）</td><td>在浏览器本地保存你的界面偏好、热键设置、以及「拆开文件夹」的临时档案，以便下次打开时恢复。</td></tr>
+    <tr><td>favicon（网站图标）</td><td>在列表中显示每个网址的图标，便于识别。图标请求只指向站点自身的图标资源。</td></tr>
+  </table>
+  <p>以上权限均在本机执行，数据不会离开你的设备。</p>
+
+  <h2>3. 数据存储与保留</h2>
+  <ul>
+    <li>书签数据：始终保存在浏览器自身的书签数据库中，由你控制；本扩展只是它的编辑工具。</li>
+    <li>设置与拆开档案：通过浏览器扩展存储 API（chrome.storage.local）保存在本机，卸载扩展即被清除。</li>
+    <li>本扩展不生成云端副本，不做异地备份，不向任何第三方传输数据。</li>
+  </ul>
+
+  <h2>4. 数据共享与披露</h2>
+  <p>我们不出售、不出租、不交易、不共享任何用户数据。由于扩展本身不具备数据上传能力，也不存在可供披露的数据集合。</p>
+
+  <h2>5. 你的控制权</h2>
+  <ul>
+    <li>随时在浏览器扩展管理页停用或卸载本扩展，所有本地数据随之清除。</li>
+    <li>「放弃改动」可撤销未保存的整理操作；「导出备份 HTML」可把当前书签导出为自己保管的文件。</li>
+    <li>删除操作仅在你点击「保存改动」后才会写入浏览器书签，且可通过撤销或备份恢复。</li>
+  </ul>
+
+  <h2>6. 儿童隐私</h2>
+  <p>本扩展不面向 13 岁以下儿童单独收集任何数据——事实上它不收集任何人的数据。</p>
+
+  <h2>7. 政策更新</h2>
+  <p>若本扩展未来新增联网功能，我们会先更新本页面的说明，并在扩展的更新说明中告知变更内容。</p>
+
+  <h2>8. 联系方式</h2>
+  <p>对本政策有任何疑问，可联系开发者：<strong>hezirong0206@outlook.com</strong></p>
+</article>
+</main>
+
+<footer>© 2026 书签整理助手 · 本页面为静态说明页，不加载任何第三方脚本或统计代码。</footer>
+</body>
+</html>
